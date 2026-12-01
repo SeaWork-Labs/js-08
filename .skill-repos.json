@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "AI 智能体办公套件：一行命令创建、读取、分析、修改 Word (.docx)、Excel (.xlsx)、PowerPoint (.pptx) 文档，无需安装 Office、零依赖。搬运自 GitHub 办公类 skill 排名第一的 iOfficeAI/OfficeCLI（30k+ ★，Apache-2.0）。输入：用户的办公文档诉求，需说明目标格式（Word/Excel/PPT/CSV）、文档用途（报告/演示/合同/论文/财务模型/看板等）、关键内容与风格要求，或待处理文档的路径。输出：可直接打开的 .docx/.xlsx/.pptx 文件（或对其的精准修改）、符合工程规范的排版与视觉设计、公式驱动的联动表格、或格式问题检测与修复报告。当用户要\"做 PPT / 做幻灯片 / 写 Wor"
+}

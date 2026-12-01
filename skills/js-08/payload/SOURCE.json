@@ -1,0 +1,49 @@
+{
+  "skill": "officecli-suite",
+  "packaged_for": "SeaWork / ZCode / 任何支持 Agent Skills（SKILL.md）格式的客户端",
+  "distill_type": "带二进制依赖的技能搬运（官方文件逐字保真 + 蒸馏解读层）",
+  "source": {
+    "repo": "iOfficeAI/OfficeCLI",
+    "url": "https://github.com/iOfficeAI/OfficeCLI",
+    "website": "https://officecli.ai",
+    "license": "Apache-2.0",
+    "latest_release": "v1.0.149 (2026-09-10)",
+    "last_commit_sha": "1f0fd1930d14653b9a041f325a952cd23d336c51",
+    "last_commit_date": "2026-09-11T01:44:56Z",
+    "root_skill_md_blob_sha": "6c299f334a2e004ff5dda05641e75f7ec4453f37",
+    "default_branch": "main"
+  },
+  "port_snapshot": {
+    "date": "2026-09-13",
+    "stars": 30489,
+    "forks": 2080,
+    "watchers": 89,
+    "open_issues": 109,
+    "language": "C#",
+    "rank_claim": "GitHub 办公类（office skill / 办公三件套 / 文档自动化）skill 星数第一。核验过程：多关键词检索（办公/公文/office/docx/pptx/xlsx/WPS/办公自动化），高于其后的 zarazhangrui/frontend-slides(29190★，偏 HTML 幻灯片设计) 与 op7418/guizang-ppt-skill(26179★，同偏设计向)；OfficeCLI 字面定位即『为 AI Agent 打造的 Office 套件』（Word/Excel/PPT 全格式读写编辑），办公属性最纯正且星数最高。fork/watcher/issue 比例健康，非刷星。"
+  },
+  "subskills_verbatim": {
+    "note": "official/ 下 12 份文件（根 SKILL.md + 11 子技能）与上游 commit 1f0fd19 逐字一致，根文件 blob SHA 已校验",
+    "base_layers": ["word(docx)", "pptx", "excel(xlsx)"],
+    "scene_layers": ["academic-paper", "financial-model", "data-dashboard", "pitch-deck", "word-form", "morph-ppt", "morph-ppt-3d"]
+  },
+  "local_verification": {
+    "platform": "macOS arm64 (Apple Silicon)",
+    "binary_version": "1.0.149",
+    "passed": [
+      "pptx create/add/view outline",
+      "docx create/add paragraph/view outline",
+      "xlsx create/set cell/公式 SUM 写入即求值(=350)",
+      "load_skill pitch-deck 子技能分发",
+      "dump 可重放 batch JSON"
+    ]
+  },
+  "files": {
+    "official/SKILL.md": "官方根技能（L1-L3 分层、驻留/batch、watch、全量陷阱表）",
+    "official/subskills/*.md": "11 份官方子技能（3 基础层 + 7 场景层 + 主 officecli）",
+    "references/cheatsheet.md": "命令速查表 + 四大内置引擎（渲染/公式/透视/模板合并）",
+    "references/usage-scenarios.md": "使用场景与选型（OfficeCLI vs python-docx/openpyxl/python-pptx）",
+    "scripts/check_updates.sh": "上游更新检测（commit SHA + SKILL.md blob SHA）",
+    "scripts/smoke_test.sh": "本机 30 秒冒烟验证脚本"
+  }
+}
